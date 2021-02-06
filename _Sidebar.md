@@ -2,7 +2,7 @@
 
 * 팀
 
-  * [Team](https://github.com/codestates/momojito_Client/wiki/Team-Rule)
+  * [Team](https://github.com/Young-mason/momojito-client/wiki/Team)
 
   * [Dev log](https://www.notion.so/Dev-Log-2a707e5b3ffd49a28baabdd4366ca720)
 
