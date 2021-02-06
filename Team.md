@@ -1,4 +1,4 @@
-# 3. Members
+# Members
 
 ---
 
